@@ -239,6 +239,7 @@ thunder-monetize.com, 3905806597, RESELLER
 triplelift.com, 14851, RESELLER, 6c33edb13117fd86
 nativo.com, 2462, RESELLER, 59521ca7cc5e9fee
 
+facebook.com, 40101691612812650, DIRECT, c3e20eee3f780d68
 
 # Arslan apps Vungle ads
 vungle.com,6a5659edf28c146c135ca511,DIRECT,c107d686becd2d77
